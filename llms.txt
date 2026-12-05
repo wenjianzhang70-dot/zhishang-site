@@ -1,46 +1,58 @@
 # Zhishang (Dongguan Zhishang Automation Technology Co., Ltd.)
 
-> Zhishang is a Dongguan, China manufacturer of glue dispensing and gluing machines for packaging and box production: hot melt and cold glue application, inline gluing lines, and custom non-standard gluing machines built to order. The site is available in English and Chinese (Chinese pages under /zh/).
+> Zhishang is a Dongguan, China manufacturer of glue dispensing and gluing machines for packaging and box production: hot melt and cold glue application, inline gluing lines, bubble pressing, case making, and custom non-standard packaging machines built to order. The site is available in English and Chinese (Chinese pages under /zh/). Full specification table: https://zhishangkj.com/llms-full.txt
 
-## Products
+## Core Entry & Engineering Tools
+
+- [Home](https://zhishangkj.com/): Overview of rigid-box gluing, spraying, bubble pressing, and custom lines.
+- [Rigid Box Machine Matcher & Plant Calculator](https://zhishangkj.com/tools/): Enter box dimensions to find the right Zhishang machine, calculate workshop footprint, power, shipping volume, and generate an RFQ spec sheet.
+- [Machine Selection Quiz](https://zhishangkj.com/quiz/): 1-minute 3-question model finder.
+- [Full Machine & Adhesive Technical Reference](https://zhishangkj.com/llms-full.txt): Machine-by-machine specifications, dimensions, power, glue grades, and mold capabilities.
+
+## Standard & Inline Products
 
 - [All Products](https://zhishangkj.com/products/): Full product range, English and Chinese.
-- [Custom Automated Meal Box Gluing Machine](https://zhishangkj.com/products/custom-automated-meal-box-gluing-machine/): Fully enclosed cabinet conveyor line with a multi-axis gluing head for automatic cold-glue application on paper meal boxes.
-- [Inline 4-Axis Glue Spraying Machine](https://zhishangkj.com/products/inline-4-axis-glue-spraying-machine/): Inline multi-axis glue spraying line.
-- [Box Punching Ribbon Machine](https://zhishangkj.com/products/box-punching-ribbon-machine/): Box punching and ribbon machine.
-- [ZS-S088A](https://zhishangkj.com/products/zs-s088a/) / [ZS-S088A-R](https://zhishangkj.com/products/zs-s088a-r/): S088A series gluing machines.
-- [ZS-S088B](https://zhishangkj.com/products/zs-s088b/) / [ZS-S088B-2-R](https://zhishangkj.com/products/zs-s088b-2-r/): S088B series gluing machines.
-- [ZS-S088C](https://zhishangkj.com/products/zs-s088c/) / [ZS-S088C-4](https://zhishangkj.com/products/zs-s088c-4/): S088C series gluing machines.
-- [ZS-S088D](https://zhishangkj.com/products/zs-s088d/) / [ZS-S088D-4](https://zhishangkj.com/products/zs-s088d-4/): S088D series gluing machines.
-- [ZS-S088E-4](https://zhishangkj.com/products/zs-s088e-4/): S088E-4 gluing machine.
-- [ZS-S088P](https://zhishangkj.com/products/zs-s088p/): S088P gluing machine.
-- [ZS-S088R-3](https://zhishangkj.com/products/zs-s088r-3/) / [ZS-S088R-4](https://zhishangkj.com/products/zs-s088r-4/): S088R series gluing machines.
-- [ZS-YH4040](https://zhishangkj.com/products/zs-yh4040/): YH4040 machine.
-- [CS4539](https://zhishangkj.com/products/cs4539/): CS4539 machine.
+- [ZS-S088E-4](https://zhishangkj.com/products/zs-s088e-4/): Inline 4-axis cold glue dispensing machine (600x600x130 mm, 1.2 m/s, 2300W).
+- [ZS-S088R-4](https://zhishangkj.com/products/zs-s088r-4/) / [ZS-S088R-3](https://zhishangkj.com/products/zs-s088r-3/): Inline 4-axis & 3-axis hot melt gluing machines (600x600x130 mm, 5300W).
+- [Inline 4-Axis Glue Spraying Machine](https://zhishangkj.com/products/inline-4-axis-glue-spraying-machine/): Inline multi-axis cold glue surface spraying line.
+- [ZS-S088C](https://zhishangkj.com/products/zs-s088c/) / [ZS-S088C-4](https://zhishangkj.com/products/zs-s088c-4/): 4-axis cabinet cold & hot melt gluing machines (900x600x150 mm).
+- [ZS-S088D](https://zhishangkj.com/products/zs-s088d/) / [ZS-S088D-4](https://zhishangkj.com/products/zs-s088d-4/): 3-axis cabinet cold & hot-glue scraping machines (900x600 mm).
+- [ZS-S088B](https://zhishangkj.com/products/zs-s088b/) / [ZS-S088B-2-R](https://zhishangkj.com/products/zs-s088b-2-r/): 4-axis dual-station cold & hot melt / PSA spraying machines.
+- [ZS-S088A](https://zhishangkj.com/products/zs-s088a/) / [ZS-S088A-R](https://zhishangkj.com/products/zs-s088a-r/): 3-axis dual-station cold & hot melt gluing machines.
+- [ZS-S088P](https://zhishangkj.com/products/zs-s088p/): 3-axis leather-box glue spraying machine (880x520x130 mm, 3-20 mm spray width).
+- [ZS-YH4040](https://zhishangkj.com/products/zs-yh4040/): Inline rigid box bubble pressing machine (400x400x120 mm, 20 pcs/min).
+- [CS4539](https://zhishangkj.com/products/cs4539/): Semi-automatic small case making machine (450x390 mm max, 15-34 pcs/min).
+- [Box Punching Ribbon Machine](https://zhishangkj.com/products/box-punching-ribbon-machine/): Servo box hole punching and automatic ribbon attaching machines.
 
-## Tools
+## Custom Non-Standard Packaging Machines (ZS-FB Series)
 
-- [Rigid Box Machine Matcher & Plant Calculator](https://zhishangkj.com/tools/): Enter box dimensions to find the right Zhishang machine, calculate workshop footprint, power, shipping volume, and generate an RFQ spec sheet.
+- [Custom Automated Meal Box Gluing Machine](https://zhishangkj.com/products/custom-automated-meal-box-gluing-machine/): Enclosed conveyor multi-axis cold-glue line for paper meal boxes.
+- [ZS-FB-004 Wine Box Inner Tray Forming Machine](https://zhishangkj.com/products/zs-fb-004/): Fully automatic wine-box inner tray forming line (350x320 mm, 800-1000 pcs/h, 10 kW).
+- [ZS-FB-007 Folding Box Punching & Slotting Machine](https://zhishangkj.com/products/zs-fb-007/): Inline punching and slotting for folding boxes (950x210 mm, 1200 pcs/h, 0.9 kW).
+- [ZS-FB-019 1200x1200mm Inline 3-Axis Cold Glue Machine](https://zhishangkj.com/products/zs-fb-019/): Heavy-duty large-format inline 3-axis cold glue dispenser (1200x1200 mm, 500-800 pcs/h, 6 kW).
+- [ZS-FB-026 Honeycomb Corner Guard Forming Machine](https://zhishangkj.com/products/zs-fb-026/): Semi-automatic honeycomb paperboard corner-guard bonding & forming (800x150x80 mm, 600-700 pcs/h).
+- [ZS-FB-017 Plastic Snap Fastener Assembly Machine](https://zhishangkj.com/products/zs-fb-017/): Male/female plastic buckle splitting and assembly cell (2 s/pc, 2.5 kW).
 
-## Guides and troubleshooting
+## Guides, Comparisons & Troubleshooting
 
-- [All Guides](https://zhishangkj.com/guides/): Gluing troubleshooting guides, English and Chinese.
+- [All Guides](https://zhishangkj.com/guides/): Engineering comparisons and gluing troubleshooting guides (EN & ZH).
+- [S088 Gluing Machine Comparison: Inline, Cabinet & 3 vs 4 Axis](https://zhishangkj.com/guides/s088-gluing-machine-comparison/)
+- [Hot Melt Gluing vs Double-Sided Tape for Rigid Boxes](https://zhishangkj.com/guides/hot-melt-gluing-vs-double-sided-tape/)
+- [Rigid Box Bubble Pressing Guide](https://zhishangkj.com/guides/rigid-box-bubble-pressing-guide/)
+- [Hot Melt Ordering Checklist](https://zhishangkj.com/guides/hot-melt-ordering-checklist/)
+- [Hot Melt vs White PVA Glue](https://zhishangkj.com/guides/hot-melt-vs-white-pva-glue/)
 - [Hot Glue Not Sticking? Causes and Fixes](https://zhishangkj.com/guides/hot-glue-not-sticking/)
 - [Glue Not Drying in Cold Weather](https://zhishangkj.com/guides/glue-not-drying-cold-weather/)
 - [Hot Melt Glue Stringing](https://zhishangkj.com/guides/hot-melt-glue-stringing/)
 - [Hot Melt Nozzle Clogging and Charring](https://zhishangkj.com/guides/hot-melt-nozzle-clogging-charring/)
-- [Hot Melt vs White PVA Glue](https://zhishangkj.com/guides/hot-melt-vs-white-pva-glue/)
 - [Rigid Box Warping](https://zhishangkj.com/guides/rigid-box-warping/)
-- [Hot Melt Ordering Checklist](https://zhishangkj.com/guides/hot-melt-ordering-checklist/)
-- [Rigid Box Bubble Pressing Guide](https://zhishangkj.com/guides/rigid-box-bubble-pressing-guide/)
-- [S088 Gluing Machine Comparison: Inline, Cabinet & 3 vs 4 Axis](https://zhishangkj.com/guides/s088-gluing-machine-comparison/)
 
 ## Key Facts & Overseas Support
 
 - Founded 2018 in Dongcheng, Dongguan (grown out of Zhishang Boutique Packaging)
-- 3,000 m2 workshop, 80 staff
-- Affiliated Jiuzhou Shunchi adhesives (VOC-tested hot melt & universal glue)
-- Affiliated Sanshi Precision Mold (24h standard / 8h urgent custom molds)
+- 3,000 m2 workshop, 500 m2 office, 80 staff (20 management, 60 operators)
+- Affiliated Jiuzhou Shunchi adhesives (VOC-tested hot melt Q-8313D / Q-8501BA & universal glue DC-805/402/806/SC-906/DC-206)
+- Affiliated Sanshi Precision Mold (founded 2020; 2 CNC, 8 mills, 1 lathe, 2 grinders; 24h standard / 8h urgent custom molds)
 - Shipping from Yantian & Shekou ports
 - Lifetime patented glue nozzle repair/trade-in
 - 7-day overseas fault repair response
@@ -52,7 +64,6 @@
 - [Glue Knowledge](https://zhishangkj.com/glue/): Glue types and selection notes.
 - [Molds](https://zhishangkj.com/molds/): Mold information.
 - [Service](https://zhishangkj.com/service/): After-sales service.
-- [Quiz](https://zhishangkj.com/quiz/): Machine selection quiz.
 - [Contact](https://zhishangkj.com/contact/): Inquiry form and contact details.
 
 ## Contact

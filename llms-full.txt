@@ -1,0 +1,57 @@
+# Dongguan Zhishang Automation Technology Co., Ltd. — Full Technical Reference (llms-full.txt)
+
+Last verified from product brochure and company presentation: 2026-12-05
+Official website: https://zhishangkj.com/ (Chinese: https://zhishangkj.com/zh/)
+
+## 1. Company & Group Facts
+- Legal name: Dongguan Zhishang Automation Technology Co., Ltd (东莞市至尚自动化科技有限公司)
+- Brand: Zhishang Technology (至尚科技 ZHI SHANG TECHNOLOGY)
+- Address: No. 42, Dongcheng Section, Huancheng East Road, Dongcheng Subdistrict, Dongguan, Guangdong, China
+- Founded: 2018 (originated from Zhishang Boutique Packaging)
+- Facility & team: 3,000 m2 workshop, 500 m2 office, 80 employees (20 management, 60 operators)
+- Export ports: Yantian and Shekou, Shenzhen
+- Service commitments: (1) Lifetime repair and trade-in replacement for self-developed patented glue nozzles (invention & utility model patents); (2) 7-day overseas machine fault repair response (domestic: 4h city / 24h province / 3d out-of-province); (3) Custom machine sample testing prior to delivery.
+- Contact: Jelly Chen | Tel / WhatsApp / WeChat: +86 158 2092 8436 | Email: sales@zhishangkj.com
+
+## 2. Standard Gluing, Spraying & Pressing Machines (Brochure & PPT Verified)
+| Model | English Name | Overall Dimensions | Effective Working Size | Speed | Power | Glue Width | Supply | URL |
+|---|---|---|---|---|---|---|---|---|
+| ZS-S088E-4 | Inline 4-Axis Cold Glue Dispensing Machine for Rigid Boxes | 1600*1080*1550MM | 600*600*130MM/50*50*25MM | 1.2 m/s | 2300W | 3-10MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088e-4/ |
+| ZS-S088R-4 | Inline 4-Axis Hot Melt Gluing Machine for Rigid Boxes | 1600*1080*1550MM | 600*600*130MM/50*50*25MM | 1.2 m/s | 5300W | 3-10MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088r-4/ |
+| ZS-S088C | 4-Axis Cabinet Cold Glue Dispensing Machine | 1330*1090*1600MM | 900*600*150MM/50*50*10MM | 1.2 m/s | 2300W | 3-10MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088c/ |
+| ZS-S088C-4 | 4-Axis Cabinet Hot Melt Glue Dispensing Machine | 1330*1090*1600MM | 900*600*150MM/50*50*10MM | 1.2 m/s | 5300W | 3-10MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088c-4/ |
+| ZS-S088D | 3-Axis Cabinet Cold Glue Dispensing Machine | 1330*1090*1600MM | 900*600MM/50*50MM | 1.2 m/s | 2000W | 3-10MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088d/ |
+| ZS-S088D-4 | 3-Axis Cabinet Hot Melt Glue Dispensing Machine | 1330*1090*1500MM | 900*600MM/50*50MM | 1.2 m/s | 4000W | 3-10MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088d-4/ |
+| ZS-S088B /ZS-S088B-2 | 4-Axis Dual-Station Glue Dispensing Machine (Standard / Large) | 890*840*1590MM / 1140*890*1590MM | 480*300*2*130MM / 540*420*2*130MM | 0.9 m/s | 1400W | 3-10MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088b/ |
+| ZS-S088A /ZS-S088A-2 | 3-Axis Dual-Station Glue Dispensing Machine (Standard / Large) | 890*840*1350MM / 1140*890*1350MM | 450*300*2*150MM / 500*420*2*150MM | 0.9 m/s | 1400W | 3-10MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088a/ |
+| ZS-S088A-R /ZS-S088A-2-R | 3-Axis Dual-Station Hot Melt Gluing Machine (Standard / Large) | 890*840*1590MM / 1140*890*1590MM | 480*300*2*130MM / 540*420*2*130MM | 0.9 m/s | 1400W | 3-10MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088a-r/ |
+| ZS-S088R-3 | Inline 3-Axis Hot Melt Gluing Machine for Rigid Boxes | L1600*W1080*H1550MM | L600*W600*H130MM / L60*W60*H30MM | 1 m/s | 5300W | 5-12mm | 220AC, 0.6Mpa | https://zhishangkj.com/products/zs-s088r-3/ |
+| ZS-S088B-2-R | 4-Axis Dual-Station Hot Melt Gluing Machine (Standard / Large) | L890*W840*H1350MM / L1140*W890*H1350MM | L450*W300*2*H150MM / L500*W400*2*H150MM; min L50*W50*H10MM | 0.8 m/s | 3500W | 5-12mm | 220AC, 0.6Mpa | https://zhishangkj.com/products/zs-s088b-2-r/ |
+| ZS-S088P | 3-Axis Glue Spraying Machine | 1400*1100*1500MM | 880*520*130MM / 50*50*1MM | 1 m/s | 1400W | 3-20MM | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-s088p/ |
+| ZS-YH4040 | Inline Rigid Box Bubble Pressing Machine | 1500*1500*1500MM | 400*400*120MM / 60*60*30MM | 20 pcs/min | 1200W | — | 220V AC, 50Hz, 0.6MPa | https://zhishangkj.com/products/zs-yh4040/ |
+| CS4539 | Semi-Automatic Small Case Making Machine | L1400*W950*H1700mm (crate L1450*W1000*H1850mm, ~490kg) | Max 450-390mm / Min 35-35mm (board 0.8*20mm, wrap 70-300g) | 15-34 pcs/min (~1.2s/pc) | 1KW | — | 220V 50Hz, 0.6-0.8MPa | https://zhishangkj.com/products/cs4539/ |
+| Inline Sprayer | Inline 4-Axis Cold Glue Spraying Machine | 1600*1080*1550MM | 600*600*130MM / 50*50*25MM | 1.2 m/s | 2300W | Spray head | 220V AC 50Hz, 0.6MPa | https://zhishangkj.com/products/inline-4-axis-glue-spraying-machine/ |
+| Punch & Ribbon | Box Punching & Ribbon Attaching Machines | Punch 1260*710*1450mm (200kg) / Ribbon 1240*620*1650mm (200kg) | Punch max 250*300*80mm / Ribbon max 450*400*120mm (ribbon 5-20mm) | Punch 23-28 pcs/min | 2.5KW / 1.5KW | — | 220V, 0.6MPa | https://zhishangkj.com/products/box-punching-ribbon-machine/ |
+
+## 3. Custom Non-Standard Machines (ZS-FB Series, PPT Verified)
+| Model | Machine Name | Exterior Dimensions | Working Area | Net Weight | Speed | Power | Supply | URL |
+|---|---|---|---|---|---|---|---|---|
+| ZS-FB-004 | Fully Automatic Wine Box Inner Tray Forming Machine | L4705*W1130*H2076MM | 350*320MM | 1100kg | 800-1000pcs/Hour | 10KW | 220AC, 0.6Mpa | https://zhishangkj.com/products/zs-fb-004/ |
+| ZS-FB-007 | On-line Punching and Slotting Machine for Folding Boxes | L3100*W1400*H1200MM | 950*210MM | 850kg | 1200pcs/Hour | 0.9KW | 220AC, 0.6Mpa | https://zhishangkj.com/products/zs-fb-007/ |
+| ZS-FB-019 | On-line Three-Axis Cold Glue Dispensing Machine (1200x1200 mm) | L3150*W1850*H1530MM | 1200*1200MM | 606kg | 500-800pcs/hour | 6KW | 220AC, 0.6Mpa | https://zhishangkj.com/products/zs-fb-019/ |
+| ZS-FB-026 | Corner Guard Semi-Automatic Forming Machine | L2260*W1200*H1600MM | 800*150*80MM | 370kg | 600-700pcs/hour | 4KW | 220AC, 0.6Mpa | https://zhishangkj.com/products/zs-fb-026/ |
+| ZS-FB-017 | Plastic Snap Fastener Splitting and Assembly Machine | 1200*1170*1780mm and 650*650*1020mm | Custom | 537kg | 2S/pc | 2.5KW | 220AC, 0.6Mpa | https://zhishangkj.com/products/zs-fb-017/ |
+| Custom Meal Box | Custom Automated Meal Box Gluing Machine | Custom enclosed conveyor | Matched to meal box | — | Line-matched | — | Cold glue, multi-axis | https://zhishangkj.com/products/custom-automated-meal-box-gluing-machine/ |
+
+## 4. Affiliated Adhesives (Guangdong Jiuzhou Shunchi, Founded 2022)
+- Hot-melt adhesives (VOC-tested, applied at 160-180 C; general service temperature note: approx. -10 to 50 C — verify export container thermal specs):
+  - Q-8313D: Yellow transparent, softening point 76-86 C
+  - Q-8501BA: Light transparent, softening point 97-107 C
+- Universal paper adhesives: Models DC-805, DC-402, DC-806, SC-906, DC-206 (initial tack builds 1-2 minutes after coating).
+- URL: https://zhishangkj.com/glue/
+
+## 5. Affiliated Precision Tooling (Dongguan Sanshi Precision Mold, Founded 2020)
+- Equipment: 2 CNC machining centers, 8 milling machines, 1 lathe, 2 grinders; ~5 tonnes of mold stock on hand.
+- Turnaround: Standard mold orders ship within 24 hours; urgent orders within 8 hours.
+- Scope: Bubble-press inner support molds, 4-piece corner forming sets, rigid-box forming molds (pre-matched to standard market machine hole patterns), paper-tube curling/cutting dies, and custom automation fixtures.
+- URL: https://zhishangkj.com/molds/
