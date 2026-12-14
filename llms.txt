@@ -4,6 +4,7 @@
 
 ## Core Entry & Engineering Tools
 
+- [Custom packaging machines](https://zhishangkj.com/custom-packaging-machines/): Six operations, line footage and project requirements.
 - [Home](https://zhishangkj.com/): Overview of rigid-box gluing, spraying, bubble pressing, and custom lines.
 - [Rigid Box Machine Matcher & Plant Calculator](https://zhishangkj.com/tools/): Enter box dimensions to find the right Zhishang machine, calculate workshop footprint, power, shipping volume, and generate an RFQ spec sheet.
 - [Machine Selection Quiz](https://zhishangkj.com/quiz/): 1-minute 3-question model finder.
