@@ -57,3 +57,5 @@ Official website: https://zhishangkj.com/ (Chinese: https://zhishangkj.com/zh/)
 - URL: https://zhishangkj.com/molds/
 
 Custom packaging projects: https://zhishangkj.com/custom-packaging-machines/
+Sidewall dispensing: https://zhishangkj.com/applications/rigid-box-glue-dispensing/
+Wrap and board bonding: https://zhishangkj.com/applications/laminated-paper-to-greyboard/
