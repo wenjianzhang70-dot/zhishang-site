@@ -59,3 +59,9 @@ Official website: https://zhishangkj.com/ (Chinese: https://zhishangkj.com/zh/)
 Custom packaging projects: https://zhishangkj.com/custom-packaging-machines/
 Sidewall dispensing: https://zhishangkj.com/applications/rigid-box-glue-dispensing/
 Wrap and board bonding: https://zhishangkj.com/applications/laminated-paper-to-greyboard/
+
+## Factory videos
+
+- [Glue dispensing inside a rigid box](https://zhishangkj.com/videos/rigid-box-inside-gluing/)
+- [Glue paths around cutouts and corners](https://zhishangkj.com/videos/contour-glue-dispensing/)
+- [Hot melt coating along a box insert](https://zhishangkj.com/videos/box-insert-hot-melt-coating/)
