@@ -1,0 +1,15 @@
+main [data-buyer-note]{margin-top:30px;margin-bottom:30px}
+main .buyer-note{border-left:4px solid var(--accent,#F2A900);background:#f3f6f9;padding:24px 30px;color:#243d52;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 38px;align-items:center}
+main .buyer-note h2{margin:0;font-size:clamp(22px,2.05vw,28px);line-height:1.27;color:var(--ink,#0f2a44);font-weight:700;border:0;padding:0;letter-spacing:0;text-wrap:pretty}
+main .buyer-note p{margin:0;font-size:16px;line-height:1.65;color:#314a5f;max-width:81ch}
+main .buyer-actions{grid-column:2;grid-row:1/3;display:grid;gap:6px;justify-items:start}
+main .buyer-actions a{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;line-height:1.35;font-size:15px;font-weight:600;text-decoration:none;color:var(--ink,#0f2a44);padding:8px 0}
+main .buyer-actions a:first-child{background:var(--ink,#0f2a44);color:white;border-radius:5px;padding:11px 16px}
+main .buyer-actions a:first-child span{color:#ffc044}
+main .buyer-actions a:hover{text-decoration:underline;text-underline-offset:3px}
+main .buyer-actions a:focus-visible{outline:3px solid #c98c00;outline-offset:3px}
+main .bn-guide .buyer-note{display:block}
+main .bn-guide .buyer-note p{margin-top:10px}
+main .bn-guide .buyer-actions{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:16px}
+@media(max-width:900px){main .buyer-note{display:block;padding:20px}main .buyer-note p{margin-top:10px}main .buyer-actions{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:16px}}
+@media(max-width:520px){main [data-buyer-note]{margin-top:20px;margin-bottom:20px}main .buyer-note{padding:18px 16px}main .buyer-note p{font-size:15px}main [data-buyer-note] .buyer-actions{display:grid;grid-template-columns:minmax(0,1fr)}main .buyer-actions a{width:100%}}
