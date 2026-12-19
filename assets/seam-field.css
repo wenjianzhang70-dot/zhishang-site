@@ -1,0 +1,43 @@
+.seam-field .seam-menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:12px}
+.seam-menu .seam-pick{display:block;text-decoration:none;padding:18px;border:1px solid #c8d6e0;border-radius:10px;background:#fff;transition:border-color .2s}
+.seam-menu .seam-pick:hover{border-color:#966121;background:#fffcf5}
+.seam-pick svg{display:block;width:100%;margin-bottom:12px}
+.seam-pick strong{font-size:19px;color:#0f2a44}
+.seam-pick span{display:block;margin-top:7px;color:#324b61;font-size:15px;line-height:1.6}
+.bench-rule{padding:16px 21px;margin:23px 0 32px;background:#f1f5f9;border-left:4px solid #ecaa20}
+.seam-field .bench-rule p{margin:4px 0 0}
+.seam-route{scroll-margin-top:88px}
+.seam-route:target>h2{border-left:5px solid #edac28;padding-left:13px}
+.seam-field .trial{padding:0;margin:15px 0 24px;border:1px solid #c7d5df;border-radius:9px;background:white;overflow:hidden}
+.seam-field .trial h3{background:#102c46;color:white;font-size:19px;font-weight:600;line-height:1.44;padding:15px 20px;margin:0}
+.trial dl{display:grid;grid-template-columns:135px 1fr;margin:0}
+.trial :is(dt,dd){padding:15px 19px;margin:0;border-bottom:1px solid #e2e9ef;line-height:1.7}
+.trial dt{font-size:15px;font-weight:bold;background:#f4f7fa;color:#0f2a44}
+.trial dt:nth-of-type(2){color:#106142;background:#eff9f5}
+.trial dt:nth-of-type(3){color:#7c5007;background:#fff6e6}
+.trial :is(dd,dt):last-of-type{border:0}
+.trial .use-check{display:block;padding:12px 18px;color:#164566;font-weight:600;border-top:1px solid #dce7ef;background:#f7fafc}
+#seam-note{scroll-margin-top:85px}
+.finish-case{border:1px solid #cedce6;margin-bottom:9px;border-radius:7px}
+.finish-case summary{cursor:pointer;padding:13px 18px;color:#163855;font-weight:650}
+.finish-case[open] summary{background:#eff4f8}
+.seam-field .finish-case p{margin:12px 18px}
+#seam-note label{margin-bottom:12px}
+#seam-note .bond-inputs{margin-bottom:0}
+#seam-note #brief{background:#f9fbfd}
+#seam-note button{margin-top:3px}
+#seam-note #save-note{background:#102c46;color:#fff}
+@media(max-width:760px){
+.seam-field .seam-menu{grid-template-columns:1fr;gap:9px}
+.seam-menu .seam-pick{padding:13px 15px;display:grid;grid-template-columns:1fr 114px;align-items:center;gap:8px}
+.seam-pick svg{grid-column:2;grid-row:1;margin:0}
+.seam-pick strong{grid-column:1;grid-row:1;font-size:17px}
+.seam-pick span{grid-column:1/-1;margin:0}
+.seam-field .trial h3{padding:13px 14px;font-size:18px}
+.trial dl{display:block}
+.trial dt{padding:6px 14px}
+.trial dd{padding:11px 14px 14px}
+#seam-note .bond-inputs{gap:0}
+#seam-note textarea,#seam-note input{scroll-margin:110px 0}
+}
+@media(max-width:369px){.seam-menu .seam-pick{grid-template-columns:1fr 84px}}

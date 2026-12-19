@@ -65,3 +65,5 @@ Wrap and board bonding: https://zhishangkj.com/applications/laminated-paper-to-g
 - [Glue dispensing inside a rigid box](https://zhishangkj.com/videos/rigid-box-inside-gluing/)
 - [Glue paths around cutouts and corners](https://zhishangkj.com/videos/contour-glue-dispensing/)
 - [Hot melt coating along a box insert](https://zhishangkj.com/videos/box-insert-hot-melt-coating/)
+- [Hot Melt on Paperboard: Fix Weak Bonds](https://zhishangkj.com/guides/hot-melt-fiber-tear/)
+- [Hot Melt Open Time vs. Set Time](https://zhishangkj.com/guides/hot-melt-open-time-vs-set-time/)
