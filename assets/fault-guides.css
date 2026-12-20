@@ -1,0 +1,22 @@
+.f-safe{padding:12px 17px;background:#fff7e7;border-left:4px solid #e09b21;font-size:15px;color:#5c411a}
+.f-images{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.f-images a{display:flex;flex-direction:column;color:#213d58;border-radius:11px;border:2px solid #d6e0e8;overflow:hidden;text-decoration:none;position:relative}
+.f-images a:is([aria-current=true],:hover){border-color:#145790;background:#eaf4ff;color:#104474}
+.f-images a[aria-current=true]:after{position:absolute;top:6px;right:6px;content:"✓";color:#142944;font-weight:800;font-size:15px;text-align:center;width:23px;line-height:23px;border-radius:50%;background:#ffb638}
+.f-images svg{background:#0c2844;display:block;width:100%;max-height:157px}
+.f-images span{padding:12px 8px;text-align:center;font-weight:700;line-height:1.35;margin:auto}
+.f-case{border:1px solid #c4d5e1;border-left:4px solid #135688;border-radius:8px;padding:20px 22px 6px;margin-top:14px;scroll-margin-top:95px}
+.f-case h3{color:#114d7e}
+.f-case b{color:#125389}
+.fnotes ol li{margin:8px 0}
+.fnotes .f-link{text-decoration:underline;color:#114b7b;font-weight:600}
+.fnotes label{display:block;margin:8px 0;font-size:15px}
+.fnotes :is(input,textarea){box-sizing:border-box;display:block;width:100%;min-width:0;border:1px solid #8ea5b6;border-radius:5px;background:white;padding:9px;font:inherit;font-size:16px;color:#142d46;margin:3px 0}
+.f-inputs,.f-count{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:12px}
+.f-count{grid-template-columns:1.2fr 1fr 1fr;align-items:center}
+.f-calc output{display:block;font-weight:700;color:#11476c;margin:10px 0}
+.f-report span{font-size:14px}
+.fnotes :focus-visible{outline:3px solid #176dbb;outline-offset:3px}
+@media(max-width:720px){.f-images{gap:6px}.f-images span{font-size:14px;padding:9px 3px}.f-case{padding:15px 14px 1px}.f-images a[aria-current=true]:after{font-size:12px;width:17px;line-height:17px;right:2px;top:2px}.f-count{gap:5px;font-size:14px}.f-count input{padding:8px 5px}.f-safe{font-size:14px}.fnotes .bond-help>a{white-space:normal}}
+@media print{.fnotes .f-case[hidden]{display:block!important}.f-report button{display:none}}
+@media(max-width:720px){.fnotes h1{font-size:clamp(25px,6.8vw,29px);text-wrap:pretty}.fnotes .bg-lead{margin-bottom:14px}.fnotes .f-safe{padding:9px 12px;line-height:1.55}.fnotes h2{margin-top:22px}.f-images span{font-size:13px}.f-case{scroll-margin-bottom:100px}.fnotes .f-report button{scroll-margin-bottom:90px}}
