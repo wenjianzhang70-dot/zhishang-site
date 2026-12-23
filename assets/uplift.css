@@ -142,3 +142,8 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:5px 0}footer a{col
 .grid>*,.rec,.recs>*{min-width:0}.rec{max-width:100%}
 .pcard .keys span{white-space:nowrap}@media(min-width:901px) and (max-width:1170px){header .btn.sm{display:inline-block!important}.pcard .keys code{font-size:.76rem}.pcard>div{padding:12px}}
 @media print{body{zoom:.84}}
+/* custom machine strip */
+.cu-h{display:flex;justify-content:space-between;align-items:flex-end;gap:18px 40px;margin-bottom:22px}.cu-h h2{margin-bottom:8px}.cu-h p{margin:0;max-width:44em}.cu-h .btn{flex:none}
+.cu-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.cu-g a{display:grid;grid-template-columns:42% 1fr;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--steel);transition:box-shadow .15s}.cu-g a:hover{box-shadow:var(--sh)}.cu-g img{display:block;width:100%;height:128px;object-fit:cover;background:#fff}.cu-g span{padding:12px 16px;font-size:.94rem}.cu-g b{display:block;color:var(--ink);font-size:1.02rem;line-height:1.35;margin-bottom:3px}
+@media(max-width:1100px){.cu-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.cu-h{display:block}.cu-h .btn{margin-top:14px}.cu-g{grid-template-columns:1fr;gap:10px}.cu-g img{height:104px}.cu-g a{grid-template-columns:36% 1fr}}
