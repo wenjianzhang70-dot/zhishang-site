@@ -81,3 +81,5 @@ Wrap and board bonding: https://zhishangkj.com/applications/laminated-paper-to-g
 - [Add an Inline Gluing Station to an Existing Line](https://zhishangkj.com/applications/inline-glue-retrofit/)
 - [非标自动化设备多少钱？算一算多久回本](https://zhishangkj.com/zh/tools/automation-payback/)
 - [Custom Machine Cost and Payback Calculator](https://zhishangkj.com/tools/automation-payback/)
+- [Which Machines Do You Need to Make Rigid Boxes?](https://zhishangkj.com/guides/rigid-box-production-equipment/)
+- [做精品盒需要哪些设备？](https://zhishangkj.com/zh/guides/rigid-box-production-equipment/)
